@@ -4,10 +4,11 @@
 
 
 
-## [Statistics](data_science/통계학노트.md)
+## Statistics
 
-- [모수와 추정량]()
-- 공분산
+- [모수와 추정량](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
+- 공분산과 상관계수
+- [귀무가설과 p-value]()
 - [T-test]()
 
 
@@ -24,9 +25,9 @@
 
 
 
-## [Supervised Learning](data_science/의사결정나무및모형비교.md)
+## Supervised Learning
 
-- [의사결정나무 및 모형비교](data_science/의사결정나무및모형비교.md)
+- [의사결정나무 및 모형비교](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%82%98%EB%AC%B4-%EB%B0%8F-%EB%AA%A8%ED%98%95%EB%B9%84%EA%B5%90)
 
 
 
