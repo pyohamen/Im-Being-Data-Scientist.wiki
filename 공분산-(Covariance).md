@@ -1,3 +1,5 @@
+# 공분산 (Covariance)
+
 쌍으로 주어진 두 확률변수 (X, Y) 의 관계를 표현하는 척도로서, 매우 큰 음수라면 두 변수는 반비례 관계이며 평균으로부터 많이 퍼져있음을 의미한다.
 
 ![f1]
@@ -48,14 +50,27 @@ Ex) X: 광고비, Y: 매출액
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=Cov(X,Y)=\sigma_{xy}=E(X-\mu_{x})(Y-\mu_{y})
 
 
+$$
+Cov(X,Y)=\sigma_{xy}=E(X-\mu_{x})(Y-\mu_{y})
+$$
 
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{x}=10,\bar{y}=25,\sum_{i=1}^{10}(x_i-\bar{x})(y_i-\bar{y})=202
 
 
+$$
+\bar{x}=10,\bar{y}=25,\sum_{i=1}^{10}(x_i-\bar{x})(y_i-\bar{y})=202
+$$
 
 [f3]:http://chart.apis.google.com/chart?cht=tx&chl=Cov(X,X)=\sigma_{xx}=E(X-\mu_{x})(X-\mu_{x})=E(X-\mu_x)^2=Var(X)=\sigma^2_x
 
 
+$$
+Cov(X,X)=\sigma_{xx}=E(X-\mu_{x})(X-\mu_{x})=E[(X-\mu_x)^2]=Var(X)=\sigma^2_x
+$$
 
 [f4]:http://chart.apis.google.com/chart?cht=tx&chl=\hat{\sigma}_{xy}=s_{xy}=\frac{\sum_{i=1}^n(x_i-\bar{x})(y_i-\bar{y})}{n-1}
 
+
+$$
+\hat{\sigma}_{xy}=s_{xy}=\frac{\sum_{i=1}^n(x_i-\bar{x})(y_i-\bar{y})}{n-1}
+$$
