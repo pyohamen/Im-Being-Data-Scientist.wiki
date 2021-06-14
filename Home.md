@@ -2,7 +2,7 @@ Hi there 👋 This page is "I'm being Data Scientist wiki".
 
 
 
-이 문서는 제가 Data Science 공부한 내용을 기록하고 다시 찾아볼 수 있는 **"저만의 사전"** 입니다. 때문에 기본적으로 제가 알고있는 것에 대해서는 따로 작성되지 않았으니, 질문이 있으시면 issue 에 남겨주세요. 해당 내용을 문서에 업데이트 하겠습니다. 😉
+이 문서는 제가 Data Science 공부한 내용을 기록하고 다시 찾아볼 수 있는 **"저만의 사전"** 입니다. 때문에 기본적으로 제가 알고있는 것에 대해서는 따로 작성되지 않았으니, 질문이 있으시면 [**issue**](https://github.com/pyohamen/Im-Being-Data-Scientist/issues) 에 남겨주세요. 해당 내용을 문서에 업데이트 하겠습니다. 😉
 
 
 
