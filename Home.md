@@ -6,22 +6,21 @@
 
 ## Statistics
 
-- [모수와 추정량](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
-- 공분산과 상관계수
+- [모수와 추정량(parameter & estimator)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
+- [공분산 (Covariance)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EA%B3%B5%EB%B6%84%EC%82%B0)
+- [자유도 (Degree of Freedom)]()
+- 상관계수 (Correlation)
 - [귀무가설과 p-value]()
 - [T-test](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/t-test)
-
-
-
-## Pandas
-
-- [Pandas classes](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Pandas-classes)
 
 
 
 ## EDA (Exploratory Data Analysis)
 
 - [EDA_101](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/EDA_101)
+- [Pandas classes](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Pandas-classes)
+- Numpy
+- Matplotlib
 
 
 
