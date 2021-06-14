@@ -7,7 +7,7 @@
 ## [Statistics](data_science/통계학노트.md)
 
 - [모수와 추정량]()
-- 공분
+- 공분산
 - [T-test]()
 
 
@@ -20,7 +20,7 @@
 
 ## EDA (Exploratory Data Analysis)
 
-- [EDA_101](data_science/01_데이터에서인사이트발견하기.md)
+- [EDA_101](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/EDA_101)
 
 
 
