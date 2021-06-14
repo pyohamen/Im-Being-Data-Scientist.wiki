@@ -1,12 +1,14 @@
-# I'm Being Data Scientist
+Hi there 👋 This page is "I'm being Data Scientist wiki".
 
-📝 Data-Science study & training repo
+
+
+이 문서는 제가 Data Science 공부한 내용을 기록하고 다시 찾아볼 수 있는 저만의 사전입니다. 때문에 기본적으로 제가 알고있는 것에 대해서는 따로 작성되지 않았으니, 질문이 있으시면 issue 에 남겨주세요. 해당 내용을 문서에 업데이트 하겠습니다. 😉
 
 
 
 ## Statistics
 
-- [모수와 추정량(parameter & estimator)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
+- [모수와 추정량(Parameter & Estimator)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
 - [공분산 (Covariance)](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EA%B3%B5%EB%B6%84%EC%82%B0)
 - [자유도 (Degree of Freedom)]()
 - 상관계수 (Correlation)
