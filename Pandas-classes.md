@@ -4,7 +4,7 @@
 
 
 
-## Series
+# Series
 
 > One-dimensional ndarray with **axis labels** (including time series).
 >
@@ -26,7 +26,7 @@
 
 
 
-## DataFrame
+# DataFrame
 
 > Two-dimensional, size-mutable, potentially heterogeneous tabular data.
 >
@@ -85,7 +85,7 @@
 
 
 
-## DataFrame.groupby
+# DataFrame.groupby
 
 > df.groupby([by]) 함수에 의해 생성된 객체. 인자 별로 그룹화되어 있으며, 인자 별로 그룹된 것들의 어떤 피처를 어떤 연산한 결과를 value 로 가질 것인지
 >
