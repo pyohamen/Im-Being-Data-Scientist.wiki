@@ -8,7 +8,7 @@ Welcome to the Im-Being-Data-Scientist wiki!
 
 ## [Statistics](data_science/통계학노트.md)
 
-- [모수와 추정량]()
+- [모수와 추정량](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%AA%A8%EC%88%98%EC%99%80-%EC%B6%94%EC%A0%95%EB%9F%89)
 - 공분
 
 
