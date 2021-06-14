@@ -14,7 +14,7 @@
 
 ## Pandas
 
-- [Pandas classes]()
+- [Pandas classes](https://github.com/pyohamen/Im-Being-Data-Scientist.wiki.git)
 
 
 
