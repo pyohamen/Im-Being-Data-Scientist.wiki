@@ -43,7 +43,4 @@
 - DNN
 - CNN
 - RNN
-- Reinforcement Learning
-  - [03_미래를예측하는데이터분석](data_science/03_미래를예측하는데이터분석.md)
-  - [04_데이터분류모델](data_science/04_데이터분류모델.md)
-  - [05_데이터분석종합예제](
+- 강화학습 (Reinforcement Learning)
