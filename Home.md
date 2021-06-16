@@ -23,7 +23,7 @@ Hi there 👋 This page is "I'm being Data Scientist wiki".
 
 ## EDA (Exploratory Data Analysis)
 
-- [EDA_101](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/EDA_101)
+- EDA_101
 - [Pandas classes](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Pandas-classes)
 - Numpy
 - Matplotlib
