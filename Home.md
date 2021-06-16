@@ -17,7 +17,7 @@ Hi there 👋 This page is "I'm being Data Scientist wiki".
 
 
 
-- 데이터 분석의 종류
+데이터 분석의 종류
 
 
 
