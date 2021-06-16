@@ -1,3 +1,9 @@
+# 의사결정나무란?
+
+결정 트리는 의사 결정 규칙과 그 결과들을 트리 구조로 도식화한 의사 결정 지원 도구의 일종입니다. 즉 스무고개 방식으로 구조화되는 것입니다.
+
+![](https://blog.kakaocdn.net/dn/wlH1u/btqwWZI9Xen/kFJDjGSFJAPxhyatC3Xhs0/img.png)
+
 # 의사결정 나무의 원리
 
 EDA 를 통해 data를 살펴보면 각 행(row) 들은 피쳐들을 갖고 있습니다. 이 중 하나의 피쳐를 정해서 해당 피쳐의 값에 대해 **특정한 하나의 값**을 정한다면, 이를 기준으로 모든 행(row) 들을 두 개의 **노드(node)** 로 분류(Binary decision rule. 이진분할) 할 수 있습니다.
