@@ -1,6 +1,6 @@
 # 의사결정 나무의 원리
 
-EDA 를 통해 data를 살펴보면 각 행(law) 들은 피쳐들을 갖고 있습니다. 이 중 하나의 피쳐를 정해서 해당 피쳐의 값에 대해 **특정한 하나의 값**을 정한다면, 이를 기준으로 모든 행(law) 들을 두 개의 **노드(node)** 로 분류(Binary decision rule. 이진분할) 할 수 있습니다.
+EDA 를 통해 data를 살펴보면 각 행(row) 들은 피쳐들을 갖고 있습니다. 이 중 하나의 피쳐를 정해서 해당 피쳐의 값에 대해 **특정한 하나의 값**을 정한다면, 이를 기준으로 모든 행(row) 들을 두 개의 **노드(node)** 로 분류(Binary decision rule. 이진분할) 할 수 있습니다.
 
 만약 특정하게 2개를 정한다면 삼진분할이 되는 것입니다. 대표적인 의사결정나무인 **CART 의사결정 나무** 는 이진분할을 사용합니다. 앞으로 CART 의사결정나무에 맞춰 설명을 이어나가겠습니다.
 
@@ -19,4 +19,3 @@ EDA 를 통해 data를 살펴보면 각 행(law) 들은 피쳐들을 갖고 있�
 - Divide-and-conquer approach
 - Greedy search using impurity measure
 - 한 번에 변수 한개씩 (One variable at a time)
-
