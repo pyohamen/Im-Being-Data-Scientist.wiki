@@ -1,3 +1,4 @@
+👈 [랜덤포레스트란?](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/What-is-RandomForest%3F)
 # 배깅; 부트스트랩 기법
 
 ​	**배깅**은 bootstrap aggregating 의 준말로서, 하나의 주어진 데이터에서 여러 개의 모델을 만들어 각 모델들 결과값의 평균을 통해 성능을 높이는 기법이다. 우선 주어진 데이터에 대해 **복원추출을 여러 번 함으로써(Bootstrap)** 여러 개의 데이터 셋을 생성할 수 있다. 
