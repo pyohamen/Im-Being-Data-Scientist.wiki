@@ -35,6 +35,9 @@ Hi there 👋 This page is "I'm being Data Scientist wiki".
 - Decision Tree
   - [What is Decision Tree?](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/what-is-decision-tree%3F)
   - [Impurity, Goodness of split](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EB%B6%88%EC%88%9C%EB%8F%84,-%ED%96%A5%EC%83%81%EB%8F%84)
+- Random Forest
+  - [What is Random Forest?]()
+  - [Bagging; bootstrap aggregating]()
 - [의사결정나무 및 모형비교](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%82%98%EB%AC%B4-%EB%B0%8F-%EB%AA%A8%ED%98%95%EB%B9%84%EA%B5%90)
 
 
