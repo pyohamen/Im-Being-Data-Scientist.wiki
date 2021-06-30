@@ -38,7 +38,6 @@ Hi there 👋 This page is "I'm being Data Scientist wiki".
 - Random Forest
   - [What is Random Forest?](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/What-is-RandomForest%3F)
   - [Bagging; bootstrap aggregating](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/Bagging,-Boosting)
-- [의사결정나무 및 모형비교](https://github.com/pyohamen/Im-Being-Data-Scientist/wiki/%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EB%82%98%EB%AC%B4-%EB%B0%8F-%EB%AA%A8%ED%98%95%EB%B9%84%EA%B5%90)
 
 
 
