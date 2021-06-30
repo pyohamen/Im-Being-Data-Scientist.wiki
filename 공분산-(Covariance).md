@@ -49,28 +49,12 @@ Ex) X: 광고비, Y: 매출액
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=Cov(X,Y)=\sigma_{xy}=E(X-\mu_{x})(Y-\mu_{y})
 
-
-$$
-Cov(X,Y)=\sigma_{xy}=E(X-\mu_{x})(Y-\mu_{y})
-$$
-
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{x}=10,\bar{y}=25,\sum_{i=1}^{10}(x_i-\bar{x})(y_i-\bar{y})=202
 
-
-$$
-\bar{x}=10,\bar{y}=25,\sum_{i=1}^{10}(x_i-\bar{x})(y_i-\bar{y})=202
-$$
 
 [f3]:http://chart.apis.google.com/chart?cht=tx&chl=Cov(X,X)=\sigma_{xx}=E(X-\mu_{x})(X-\mu_{x})=E(X-\mu_x)^2=Var(X)=\sigma^2_x
 
 
-$$
-Cov(X,X)=\sigma_{xx}=E(X-\mu_{x})(X-\mu_{x})=E[(X-\mu_x)^2]=Var(X)=\sigma^2_x
-$$
-
 [f4]:http://chart.apis.google.com/chart?cht=tx&chl=\hat{\sigma}_{xy}=s_{xy}=\frac{\sum_{i=1}^n(x_i-\bar{x})(y_i-\bar{y})}{n-1}
 
 
-$$
-\hat{\sigma}_{xy}=s_{xy}=\frac{\sum_{i=1}^n(x_i-\bar{x})(y_i-\bar{y})}{n-1}
-$$
